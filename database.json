@@ -5702,24 +5702,24 @@
       "roleExpiresAt": 0,
       "rolePermanent": true,
       "roleMonths": 0,
-      "limit": 1946,
+      "limit": 1944,
       "freeUsed": 0,
       "freeResetAt": 1794255381401,
       "claimedCodes": [],
       "apiKey": "NOTZACK-3HB6X6KLZVNR",
       "allowedHosts": [],
       "banned": null,
-      "totalReacts": 277,
+      "totalReacts": 278,
       "legacyMigrated": true,
       "autoReact": {
         "enabled": true,
         "code": "0029VbCOihwFCCoTtsKHkt0E",
-        "lastId": 511,
+        "lastId": 512,
         "emoji": "🗿✨🥰💕🍀",
-        "reacted": 243,
+        "reacted": 244,
         "error": "",
         "updatedAt": 1794380188473,
-        "lastAt": 1795898493958
+        "lastAt": 1795899453685
       },
       "badge": {
         "icon": "crown",
@@ -14933,6 +14933,15 @@
   "feedSeq": 11,
   "logs": [
     {
+      "id": "mx0w5z3p-mx0uh6tp-95e8",
+      "ts": 1795899453685,
+      "type": "autoreact",
+      "text": "Auto react 🗿✨🥰💕🍀 ke 0029VbCOihwFCCoTtsKHkt0E/512",
+      "uid": "user_3Llzh0KuQUvJB7VveCsFFDjtIoB",
+      "username": "notzack",
+      "meta": null
+    },
+    {
       "id": "mx0vlekm-mx0uh6to-dj17",
       "ts": 1795898493958,
       "type": "autoreact",
@@ -16721,15 +16730,6 @@
       "text": "Auto react 🗿✨🥰💕🍀 ke 0029VbCOihwFCCoTtsKHkt0E/471",
       "uid": "user_3Llzh0KuQUvJB7VveCsFFDjtIoB",
       "username": "notzack",
-      "meta": null
-    },
-    {
-      "id": "mwp2rtdl-mwp1ujzj-bbqb",
-      "ts": 1795184956281,
-      "type": "react",
-      "text": "React 👍 ke 0029Vb6ixcSLtOj6AHNPQh2s/2828 (gratis)",
-      "uid": "user_3MNJ5GfeyOso5XzcoJ5iAk5OHtn",
-      "username": "sjajja",
       "meta": null
     }
   ],
