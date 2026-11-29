@@ -935,17 +935,17 @@
       "apiKey": "BARZ_DEV-64GWQU8TUB48",
       "allowedHosts": [],
       "banned": null,
-      "totalReacts": 152,
+      "totalReacts": 153,
       "legacyMigrated": true,
       "autoReact": {
         "enabled": true,
         "code": "0029Vb8KMS32phHVPVQEXu1c",
-        "lastId": 829,
+        "lastId": 830,
         "emoji": "🔥",
-        "reacted": 120,
+        "reacted": 121,
         "error": "",
         "updatedAt": 1795716389255,
-        "lastAt": 1795795990558
+        "lastAt": 1795954779989
       },
       "badge": {
         "icon": "biohazard",
@@ -15191,6 +15191,15 @@
   "feedSeq": 11,
   "logs": [
     {
+      "id": "mx1t3t5h-mx1rzmrb-6i6t",
+      "ts": 1795954779989,
+      "type": "autoreact",
+      "text": "Auto react 🔥 ke 0029Vb8KMS32phHVPVQEXu1c/830",
+      "uid": "user_3LQypNvWSzfbPUQbKDJ7nUI1g7Q",
+      "username": "barz_dev",
+      "meta": null
+    },
+    {
       "id": "mx1sgtf8-mx1sf6ru-2ruh",
       "ts": 1795953707252,
       "type": "react",
@@ -16979,15 +16988,6 @@
       "text": "Redeem BARZ-BAIK · +37 limit",
       "uid": "user_3MOaPD5DwC8hRQYoKVuuumuhHuW",
       "username": "rara",
-      "meta": null
-    },
-    {
-      "id": "mwpcwu5q-mwpbs5s7-op85",
-      "ts": 1795201986734,
-      "type": "autoreact",
-      "text": "Auto react 🗿✨🥰💕🍀 ke 0029VbCOihwFCCoTtsKHkt0E/473",
-      "uid": "user_3Llzh0KuQUvJB7VveCsFFDjtIoB",
-      "username": "notzack",
       "meta": null
     }
   ],
