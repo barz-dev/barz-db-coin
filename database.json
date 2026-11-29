@@ -13943,13 +13943,13 @@
       "rolePermanent": false,
       "roleMonths": 0,
       "limit": 0,
-      "freeUsed": 0,
-      "freeResetAt": 0,
+      "freeUsed": 1,
+      "freeResetAt": 1796004907445,
       "claimedCodes": [],
       "apiKey": "HANZY27-7EA878M558L8",
       "allowedHosts": [],
       "banned": null,
-      "totalReacts": 0,
+      "totalReacts": 1,
       "legacyMigrated": true,
       "autoReact": {
         "enabled": false,
@@ -15292,6 +15292,15 @@
   ],
   "feedSeq": 11,
   "logs": [
+    {
+      "id": "mx1x8aet-mx1x7ldu-g8dc",
+      "ts": 1795961707445,
+      "type": "react",
+      "text": "React 🔥😂🤝🥵 ke 0029VbDpmCo3mFY7QbAVe025/121 (gratis)",
+      "uid": "user_3MmhLUWcOb4BCJOquJZLLv8RbFR",
+      "username": "hanzy27",
+      "meta": null
+    },
     {
       "id": "mx1wmss4-mx1wkyk6-gv9c",
       "ts": 1795960704820,
@@ -17079,15 +17088,6 @@
       "ts": 1795330125895,
       "type": "autoreact",
       "text": "Auto react 🗿✨🥰💕🍀 ke 0029VbCOihwFCCoTtsKHkt0E/481",
-      "uid": "user_3Llzh0KuQUvJB7VveCsFFDjtIoB",
-      "username": "notzack",
-      "meta": null
-    },
-    {
-      "id": "mwrh6sn9-mwrh4cri-177e",
-      "ts": 1795330102149,
-      "type": "autoreact",
-      "text": "Auto react 🗿✨🥰💕🍀 ke 0029VbCOihwFCCoTtsKHkt0E/480",
       "uid": "user_3Llzh0KuQUvJB7VveCsFFDjtIoB",
       "username": "notzack",
       "meta": null
