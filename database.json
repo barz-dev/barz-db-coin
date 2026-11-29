@@ -14756,6 +14756,26 @@
       "createdAt": 1795869972053,
       "expiresAt": 1795896972000,
       "fulfilled": false
+    },
+    "1Y_j36KKzLkLajEJGFHl": {
+      "id": "1Y_j36KKzLkLajEJGFHl",
+      "ref": "RCH-MX1E7Z1V-1B181B",
+      "uid": "user_3MldrjsNXhXVPQjIpsHBqzSU9Uu",
+      "gw": "buatqris",
+      "kind": "limit",
+      "units": 50,
+      "amount": 2375,
+      "label": "50 Limit · diskon 5%",
+      "txId": "KB7N-26PU-11B4-29PK",
+      "qrisUrl": "https://app.buatqris.site/poto/qris/KB7N-26PU-11B4-29PK.png",
+      "qrisString": "",
+      "payUrl": "https://app.buatqris.site/trx/KB7N-26PU-11B4-29PK",
+      "payAmount": 2560,
+      "test": false,
+      "status": "pending",
+      "createdAt": 1795929780019,
+      "expiresAt": 1795956780000,
+      "fulfilled": false
     }
   },
   "settings": {
