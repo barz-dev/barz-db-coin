@@ -13719,13 +13719,13 @@
       "rolePermanent": false,
       "roleMonths": 0,
       "limit": 0,
-      "freeUsed": 0,
-      "freeResetAt": 0,
+      "freeUsed": 1,
+      "freeResetAt": 1795983260064,
       "claimedCodes": [],
       "apiKey": "AZHAR124133-YQJH2STF22NM",
       "allowedHosts": [],
       "banned": null,
-      "totalReacts": 0,
+      "totalReacts": 1,
       "legacyMigrated": true,
       "autoReact": {
         "enabled": false,
@@ -15054,6 +15054,15 @@
   ],
   "feedSeq": 11,
   "logs": [
+    {
+      "id": "mx1kcb6o-mx1k6ctu-ubot",
+      "ts": 1795940060064,
+      "type": "react",
+      "text": "React 💦😹🏳️🌈 ke 0029VbAABoLISTkRciaTJo0P/2479 (gratis)",
+      "uid": "user_3MlzaRKLxOBPskEShLt85y1otNg",
+      "username": "azhar124133",
+      "meta": null
+    },
     {
       "id": "mx1k8t6m-mx1k6cu8-pzl1",
       "ts": 1795939896766,
@@ -16843,15 +16852,6 @@
       "text": "React 🔥🍀💦😱🙏 ke 0029VbEwhYK30LKUp7BDN/943 (gratis)",
       "uid": "user_3MNNhj33JJKGv8UjFnbiboXTIMl",
       "username": "dirstore_23",
-      "meta": null
-    },
-    {
-      "id": "mwp3om1v-mwp37imt-lht3",
-      "ts": 1795186486435,
-      "type": "react",
-      "text": "React ❤️🔥🙏👍🗿 ke 0029VbE14LY8vd1LPKV52D11/187 (gratis)",
-      "uid": "user_3MNLrp7zVTNRkWXW0FdAfqPnWyV",
-      "username": "ryy",
       "meta": null
     }
   ],
