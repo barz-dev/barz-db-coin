@@ -13751,13 +13751,13 @@
       "rolePermanent": false,
       "roleMonths": 0,
       "limit": 0,
-      "freeUsed": 0,
-      "freeResetAt": 0,
+      "freeUsed": 1,
+      "freeResetAt": 1795987914421,
       "claimedCodes": [],
       "apiKey": "STFU-GX6TZVPJXG4X",
       "allowedHosts": [],
       "banned": null,
-      "totalReacts": 0,
+      "totalReacts": 1,
       "legacyMigrated": true,
       "autoReact": {
         "enabled": false,
@@ -15088,6 +15088,15 @@
   ],
   "feedSeq": 11,
   "logs": [
+    {
+      "id": "mx1n42id-mx1n358o-esxe",
+      "ts": 1795944714421,
+      "type": "react",
+      "text": "React 🗿👍🔥🤡⭐ ke 0029Vb9sf5kA89McpgOWrT2O/105 (gratis)",
+      "uid": "user_3Mm8zQFEyWzvlq0E7VnYgnsYzbd",
+      "username": "stfu",
+      "meta": null
+    },
     {
       "id": "mx1kk2zg-mx1k6cua-y611",
       "ts": 1795940422684,
@@ -16877,15 +16886,6 @@
       "text": "React 😱🍀🤣🔥✨ ke 0029VbApXBrDjiOdQbZpbD2f/7553 (gratis)",
       "uid": "user_3LR8QJptHdOsGWFpV6tiEx94dhs",
       "username": "dapreaction_vvip",
-      "meta": null
-    },
-    {
-      "id": "mwp4wrmn-mwp44pey-oe82",
-      "ts": 1795188546527,
-      "type": "react",
-      "text": "React ❤🌻🍅🌟🔥 ke 0029VbDktpFGJP8HSyt1fb1E/123 (gratis)",
-      "uid": "user_3MNQ8uYG8KaKoocJf2hWk3VzM0q",
-      "username": "mxwell",
       "meta": null
     }
   ],
