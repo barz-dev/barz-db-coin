@@ -14772,7 +14772,7 @@
       "payUrl": "https://app.buatqris.site/trx/KB7N-26PU-11B4-29PK",
       "payAmount": 2560,
       "test": false,
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1795929780019,
       "expiresAt": 1795956780000,
       "fulfilled": false
