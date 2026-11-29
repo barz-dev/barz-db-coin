@@ -13655,13 +13655,13 @@
       "rolePermanent": false,
       "roleMonths": 0,
       "limit": 0,
-      "freeUsed": 1,
+      "freeUsed": 2,
       "freeResetAt": 1795972676953,
       "claimedCodes": [],
       "apiKey": "CELL_-TE525AFRZJQT",
       "allowedHosts": [],
       "banned": null,
-      "totalReacts": 1,
+      "totalReacts": 2,
       "legacyMigrated": true,
       "autoReact": {
         "enabled": false,
@@ -14966,6 +14966,15 @@
   ],
   "feedSeq": 11,
   "logs": [
+    {
+      "id": "mx1e1zn9-mx1dy00q-rwrz",
+      "ts": 1795929500853,
+      "type": "react",
+      "text": "React 👍👍👍👍👍 ke 0029Vat35BL0Vyc8g2SqEG1p/187 (gratis)",
+      "uid": "user_3MldrjsNXhXVPQjIpsHBqzSU9Uu",
+      "username": "cell_",
+      "meta": null
+    },
     {
       "id": "mx1e1h7d-mx1dy00p-19oi",
       "ts": 1795929476953,
@@ -16755,15 +16764,6 @@
       "text": "React ❤️🔥🙏👍🗿 ke 0029VbE14LY8vd1LPKV52D11/750 (gratis)",
       "uid": "user_3MNLrp7zVTNRkWXW0FdAfqPnWyV",
       "username": "ryy",
-      "meta": null
-    },
-    {
-      "id": "mwp3awh8-mwp37iqm-vpal",
-      "ts": 1795185846764,
-      "type": "react",
-      "text": "React 😌 ke 0029Vb8qR7KEawdlP2M8uL3b/741 (gratis)",
-      "uid": "user_3MNKdUD4xNNn4sErumwTrUHgKg5",
-      "username": "levram",
       "meta": null
     }
   ],
