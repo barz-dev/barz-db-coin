@@ -13783,13 +13783,13 @@
       "rolePermanent": false,
       "roleMonths": 0,
       "limit": 0,
-      "freeUsed": 2,
+      "freeUsed": 3,
       "freeResetAt": 1795995243478,
       "claimedCodes": [],
       "apiKey": "MISTERIASTAGANAG-6TT5SQ9G6NXN",
       "allowedHosts": [],
       "banned": null,
-      "totalReacts": 2,
+      "totalReacts": 3,
       "legacyMigrated": true,
       "autoReact": {
         "enabled": false,
@@ -15122,6 +15122,15 @@
   ],
   "feedSeq": 11,
   "logs": [
+    {
+      "id": "mx1rkhpb-mx1rcsix-mi7x",
+      "ts": 1795952199071,
+      "type": "react",
+      "text": "React 🤡🤡🤡🤡🤡 ke 0029VbDYvoyBFLgSIsKZ4D31/900 (gratis)",
+      "uid": "user_3MmNRN2b2DCgiVFoPGIU317Mgqu",
+      "username": "misteriastaganag",
+      "meta": null
+    },
     {
       "id": "mx1rh916-mx1rcsiw-03lo",
       "ts": 1795952047866,
@@ -16909,15 +16918,6 @@
       "ts": 1795190135904,
       "type": "react",
       "text": "React 🔥👆🥶😳 ke 0029Vb8Ahsm2phHR7AkyIx2O/1064",
-      "uid": "user_3Ly8E7ZanVufsJWYOChvjhSzrHv",
-      "username": "rasya",
-      "meta": null
-    },
-    {
-      "id": "mwp5se5n-mwp5s5hn-zadp",
-      "ts": 1795190022059,
-      "type": "react",
-      "text": "React 👍❤👌👆 ke 0029Vb8Ahsm2phHR7AkyIx2O/1063",
       "uid": "user_3Ly8E7ZanVufsJWYOChvjhSzrHv",
       "username": "rasya",
       "meta": null
