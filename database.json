@@ -13655,13 +13655,13 @@
       "rolePermanent": false,
       "roleMonths": 0,
       "limit": 0,
-      "freeUsed": 2,
+      "freeUsed": 3,
       "freeResetAt": 1795972676953,
       "claimedCodes": [],
       "apiKey": "CELL_-TE525AFRZJQT",
       "allowedHosts": [],
       "banned": null,
-      "totalReacts": 2,
+      "totalReacts": 3,
       "legacyMigrated": true,
       "autoReact": {
         "enabled": false,
@@ -14966,6 +14966,15 @@
   ],
   "feedSeq": 11,
   "logs": [
+    {
+      "id": "mx1e2j5p-mx1dy00r-z0vm",
+      "ts": 1795929526141,
+      "type": "react",
+      "text": "React 👍❤️🗿 ke 0029Vat35BL0Vyc8g2SqEG1p/187 (gratis)",
+      "uid": "user_3MldrjsNXhXVPQjIpsHBqzSU9Uu",
+      "username": "cell_",
+      "meta": null
+    },
     {
       "id": "mx1e1zn9-mx1dy00q-rwrz",
       "ts": 1795929500853,
@@ -16753,15 +16762,6 @@
       "ts": 1795186478239,
       "type": "react",
       "text": "React ❤️🔥🙏👍🗿 ke 0029VbE14LY8vd1LPKV52D11/187 (gratis)",
-      "uid": "user_3MNLrp7zVTNRkWXW0FdAfqPnWyV",
-      "username": "ryy",
-      "meta": null
-    },
-    {
-      "id": "mwp3ngsp-mwp37imr-htta",
-      "ts": 1795186432969,
-      "type": "react",
-      "text": "React ❤️🔥🙏👍🗿 ke 0029VbE14LY8vd1LPKV52D11/750 (gratis)",
       "uid": "user_3MNLrp7zVTNRkWXW0FdAfqPnWyV",
       "username": "ryy",
       "meta": null
