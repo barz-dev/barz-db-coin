@@ -7439,16 +7439,16 @@
       "roleExpiresAt": 0,
       "rolePermanent": false,
       "roleMonths": 0,
-      "limit": 33,
-      "freeUsed": 3,
-      "freeResetAt": 1795227189087,
+      "limit": 31,
+      "freeUsed": 0,
+      "freeResetAt": 1795963721858,
       "claimedCodes": [
         "BARZ-BAIK"
       ],
       "apiKey": "NIZAM-Y2F267TSCPTS",
       "allowedHosts": [],
       "banned": null,
-      "totalReacts": 11,
+      "totalReacts": 12,
       "legacyMigrated": true,
       "autoReact": {
         "enabled": false,
@@ -14933,6 +14933,15 @@
   "feedSeq": 11,
   "logs": [
     {
+      "id": "mx18pjeq-mx18pbpi-mgaf",
+      "ts": 1795920521858,
+      "type": "react",
+      "text": "React 👍 ke 0029VbEWL4e9RZARoqtKR93K/372",
+      "uid": "user_3LxG58O0NLhmCjcgPzUXPGJdKvP",
+      "username": "nizam",
+      "meta": null
+    },
+    {
       "id": "mx0w5z3p-mx0uh6tp-95e8",
       "ts": 1795899453685,
       "type": "autoreact",
@@ -16721,15 +16730,6 @@
       "text": "React 😭😌🫠🥹 ke 0029Vb8qR7KEawdlP2M8uL3b/741 (gratis)",
       "uid": "user_3MNKdUD4xNNn4sErumwTrUHgKg5",
       "username": "levram",
-      "meta": null
-    },
-    {
-      "id": "mwp2zn8e-mwoz07tw-x33e",
-      "ts": 1795185321566,
-      "type": "autoreact",
-      "text": "Auto react 🗿✨🥰💕🍀 ke 0029VbCOihwFCCoTtsKHkt0E/471",
-      "uid": "user_3Llzh0KuQUvJB7VveCsFFDjtIoB",
-      "username": "notzack",
       "meta": null
     }
   ],
