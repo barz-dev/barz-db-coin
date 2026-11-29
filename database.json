@@ -13719,13 +13719,13 @@
       "rolePermanent": false,
       "roleMonths": 0,
       "limit": 0,
-      "freeUsed": 1,
+      "freeUsed": 2,
       "freeResetAt": 1795983260064,
       "claimedCodes": [],
       "apiKey": "AZHAR124133-YQJH2STF22NM",
       "allowedHosts": [],
       "banned": null,
-      "totalReacts": 1,
+      "totalReacts": 2,
       "legacyMigrated": true,
       "autoReact": {
         "enabled": false,
@@ -15054,6 +15054,15 @@
   ],
   "feedSeq": 11,
   "logs": [
+    {
+      "id": "mx1kd8nh-mx1k6ctv-ebas",
+      "ts": 1795940103437,
+      "type": "react",
+      "text": "React 💦 ke 0029VbAABoLISTkRciaTJo0P/2479 (gratis)",
+      "uid": "user_3MlzaRKLxOBPskEShLt85y1otNg",
+      "username": "azhar124133",
+      "meta": null
+    },
     {
       "id": "mx1kcb6o-mx1k6ctu-ubot",
       "ts": 1795940060064,
@@ -16839,15 +16848,6 @@
     {
       "id": "mwp4b3sx-mwp44pew-f7kq",
       "ts": 1795187535873,
-      "type": "react",
-      "text": "React 🔥🍀💦😱🙏 ke 0029VbEwhYK30LKUp7BDN/943 (gratis)",
-      "uid": "user_3MNNhj33JJKGv8UjFnbiboXTIMl",
-      "username": "dirstore_23",
-      "meta": null
-    },
-    {
-      "id": "mwp491s9-mwp44pev-gjj9",
-      "ts": 1795187439945,
       "type": "react",
       "text": "React 🔥🍀💦😱🙏 ke 0029VbEwhYK30LKUp7BDN/943 (gratis)",
       "uid": "user_3MNNhj33JJKGv8UjFnbiboXTIMl",
