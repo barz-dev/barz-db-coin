@@ -14509,7 +14509,7 @@
       "id": "user_3MvFGjj5QQEGoFtrLfIH2rifL8K",
       "email": "infinixhott023@gmail.com",
       "emailVerified": true,
-      "username": "",
+      "username": "fizz",
       "alias": "",
       "avatar": false,
       "avatarVer": 0,
@@ -14522,7 +14522,7 @@
       "freeUsed": 0,
       "freeResetAt": 0,
       "claimedCodes": [],
-      "apiKey": "",
+      "apiKey": "FIZZ-C7YT9875L8NL",
       "allowedHosts": [],
       "banned": null,
       "totalReacts": 0,
@@ -14953,7 +14953,8 @@
     "xviee": "user_3MsN5ffJVC40OhApDlvR1t5iOuW",
     "aysudogan": "user_3MuHMe7Pl0MpjG9WywrXsjUWa9F",
     "jadiy123": "user_3MuUrD2USxPUWKEAKKtb3oKUaW7",
-    "yeaseoul": "user_3MvDHs3cxOZ2opQthunW6lf0tuv"
+    "yeaseoul": "user_3MvDHs3cxOZ2opQthunW6lf0tuv",
+    "fizz": "user_3MvFGjj5QQEGoFtrLfIH2rifL8K"
   },
   "apikeys": {
     "BARZ_DEV-64GWQU8TUB48": "user_3LQypNvWSzfbPUQbKDJ7nUI1g7Q",
@@ -15370,7 +15371,8 @@
     "XVIEE-THG4GF82QQ42": "user_3MsN5ffJVC40OhApDlvR1t5iOuW",
     "AYSUDOGAN-PEAHNGTL7Y5J": "user_3MuHMe7Pl0MpjG9WywrXsjUWa9F",
     "JADIY123-3V4F6T24XGJL": "user_3MuUrD2USxPUWKEAKKtb3oKUaW7",
-    "YEASEOUL-QSGT4JNBHK5K": "user_3MvDHs3cxOZ2opQthunW6lf0tuv"
+    "YEASEOUL-QSGT4JNBHK5K": "user_3MvDHs3cxOZ2opQthunW6lf0tuv",
+    "FIZZ-C7YT9875L8NL": "user_3MvFGjj5QQEGoFtrLfIH2rifL8K"
   },
   "orders": {
     "gsVovOraBQBhERMsRoyW": {
