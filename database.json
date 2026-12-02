@@ -15587,7 +15587,7 @@
       "payUrl": "https://app.buatqris.site/trx/X5FK-2662-128D-03ZF",
       "payAmount": 2521,
       "test": false,
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1796242182290,
       "expiresAt": 1796269182000,
       "fulfilled": false
