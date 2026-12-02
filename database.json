@@ -14486,7 +14486,7 @@
       "roleExpiresAt": 0,
       "rolePermanent": false,
       "roleMonths": 0,
-      "limit": 0,
+      "limit": 50,
       "freeUsed": 0,
       "freeResetAt": 0,
       "claimedCodes": [],
@@ -15532,10 +15532,11 @@
       "payUrl": "https://app.buatqris.site/trx/UL2N-26DF-12VT-02Y5",
       "payAmount": 2486,
       "test": false,
-      "status": "pending",
+      "status": "paid",
       "createdAt": 1796222110294,
       "expiresAt": 1796249110000,
-      "fulfilled": false
+      "fulfilled": true,
+      "paidAt": 1796222168171
     }
   },
   "settings": {
@@ -15746,6 +15747,18 @@
   ],
   "feedSeq": 11,
   "logs": [
+    {
+      "id": "mx68av7t-mx68aurk-6fqw",
+      "ts": 1796222168201,
+      "type": "purchase",
+      "text": "Pembelian berhasil: 50 Limit · diskon 5% · Rp2.486",
+      "uid": "user_3MvDHs3cxOZ2opQthunW6lf0tuv",
+      "username": "yeaseoul",
+      "meta": {
+        "kind": "limit",
+        "amount": 2486
+      }
+    },
     {
       "id": "mx1x9erq-mx1x7ldv-ffrj",
       "ts": 1795961759750,
@@ -17533,15 +17546,6 @@
       "ts": 1795332066305,
       "type": "autoreact",
       "text": "Auto react 🗿✨🥰💕🍀 ke 0029VbCOihwFCCoTtsKHkt0E/483",
-      "uid": "user_3Llzh0KuQUvJB7VveCsFFDjtIoB",
-      "username": "notzack",
-      "meta": null
-    },
-    {
-      "id": "mwrh7u1m-mwrh4crk-1k77",
-      "ts": 1795330150618,
-      "type": "autoreact",
-      "text": "Auto react 🗿✨🥰💕🍀 ke 0029VbCOihwFCCoTtsKHkt0E/482",
       "uid": "user_3Llzh0KuQUvJB7VveCsFFDjtIoB",
       "username": "notzack",
       "meta": null
