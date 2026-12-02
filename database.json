@@ -15571,6 +15571,26 @@
       "expiresAt": 1796249110000,
       "fulfilled": true,
       "paidAt": 1796222168171
+    },
+    "pSXTN1h-Qqg_7P8NV4RF": {
+      "id": "pSXTN1h-Qqg_7P8NV4RF",
+      "ref": "RCH-MX6K7U6Q-8FBF62",
+      "uid": "user_3MuHMe7Pl0MpjG9WywrXsjUWa9F",
+      "gw": "buatqris",
+      "kind": "limit",
+      "units": 50,
+      "amount": 2375,
+      "label": "50 Limit · diskon 5%",
+      "txId": "X5FK-2662-128D-03ZF",
+      "qrisUrl": "https://app.buatqris.site/poto/qris/X5FK-2662-128D-03ZF.png",
+      "qrisString": "",
+      "payUrl": "https://app.buatqris.site/trx/X5FK-2662-128D-03ZF",
+      "payAmount": 2521,
+      "test": false,
+      "status": "pending",
+      "createdAt": 1796242182290,
+      "expiresAt": 1796269182000,
+      "fulfilled": false
     }
   },
   "settings": {
