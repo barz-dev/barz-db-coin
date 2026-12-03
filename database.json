@@ -15951,7 +15951,7 @@
       "payUrl": "https://app.buatqris.site/trx/EMPP-26EN-128R-03WH",
       "payAmount": 2507,
       "test": false,
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1796313097236,
       "expiresAt": 1796340098000,
       "fulfilled": false
