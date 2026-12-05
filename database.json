@@ -15473,7 +15473,7 @@
       "id": "user_3N332tSdJpGBPCwFTENdtqke9EE",
       "email": "faadde839@gmail.com",
       "emailVerified": true,
-      "username": "",
+      "username": "ruzh",
       "alias": "Faadil",
       "avatar": false,
       "avatarVer": 0,
@@ -15486,7 +15486,7 @@
       "freeUsed": 0,
       "freeResetAt": 0,
       "claimedCodes": [],
-      "apiKey": "",
+      "apiKey": "RUZH-RG9Z4JP9YEZB",
       "allowedHosts": [],
       "banned": null,
       "totalReacts": 0,
@@ -15947,7 +15947,8 @@
     "russokelly357": "user_3N2rVKHnh98lAEHQuQWFLirlOhO",
     "jejeypie": "user_3N2tkVW9eKiUOQvBZ2gZpgd9mMP",
     "dho": "user_3N2w1m0gg5P5du8Yv1TLbwTZqC6",
-    "joko_012": "user_3N32JyqzG2olsBZKVCbkPMLLkPy"
+    "joko_012": "user_3N32JyqzG2olsBZKVCbkPMLLkPy",
+    "ruzh": "user_3N332tSdJpGBPCwFTENdtqke9EE"
   },
   "apikeys": {
     "BARZ_DEV-64GWQU8TUB48": "user_3LQypNvWSzfbPUQbKDJ7nUI1g7Q",
@@ -16394,7 +16395,8 @@
     "RUSSOKELLY357-8U7Z646CVQ5T": "user_3N2rVKHnh98lAEHQuQWFLirlOhO",
     "JEJEYPIE-HAJSFL7EH2EA": "user_3N2tkVW9eKiUOQvBZ2gZpgd9mMP",
     "DHO-56YPVTP9XVGJ": "user_3N2w1m0gg5P5du8Yv1TLbwTZqC6",
-    "JOKO_012-PEFNQRL86ZC4": "user_3N32JyqzG2olsBZKVCbkPMLLkPy"
+    "JOKO_012-PEFNQRL86ZC4": "user_3N32JyqzG2olsBZKVCbkPMLLkPy",
+    "RUZH-RG9Z4JP9YEZB": "user_3N332tSdJpGBPCwFTENdtqke9EE"
   },
   "orders": {
     "gsVovOraBQBhERMsRoyW": {
