@@ -15724,6 +15724,38 @@
         "error": "",
         "updatedAt": 0
       }
+    },
+    "user_3N43JSBM6XJ9XKWG00RMTaxsz73": {
+      "id": "user_3N43JSBM6XJ9XKWG00RMTaxsz73",
+      "email": "simbaryesaya@gmail.com",
+      "emailVerified": true,
+      "username": "",
+      "alias": "Yesaya",
+      "avatar": false,
+      "avatarVer": 0,
+      "createdAt": 1796492443050,
+      "role": "free",
+      "roleExpiresAt": 0,
+      "rolePermanent": false,
+      "roleMonths": 0,
+      "limit": 0,
+      "freeUsed": 0,
+      "freeResetAt": 0,
+      "claimedCodes": [],
+      "apiKey": "",
+      "allowedHosts": [],
+      "banned": null,
+      "totalReacts": 0,
+      "legacyMigrated": false,
+      "autoReact": {
+        "enabled": false,
+        "code": "",
+        "lastId": 0,
+        "emoji": "",
+        "reacted": 0,
+        "error": "",
+        "updatedAt": 0
+      }
     }
   },
   "usernames": {
