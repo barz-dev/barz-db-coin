@@ -16465,6 +16465,28 @@
       "createdAt": 1796313097236,
       "expiresAt": 1796340098000,
       "fulfilled": false
+    },
+    "5gwAWRXq_LZtX9wLNDE1": {
+      "id": "5gwAWRXq_LZtX9wLNDE1",
+      "ref": "RCH-MX9W5WV4-305149",
+      "uid": "user_3N2SA86F1CLlkGh0EZMGg8RGG9Q",
+      "gw": "buatqris",
+      "kind": "role",
+      "tier": "vip",
+      "months": 1,
+      "perm": false,
+      "amount": 47500,
+      "label": "1 Bulan VIP · diskon 5%",
+      "txId": "87SV-26N8-12N4-059X",
+      "qrisUrl": "https://app.buatqris.site/poto/qris/87SV-26N8-12N4-059X.png",
+      "qrisString": "",
+      "payUrl": "https://app.buatqris.site/trx/87SV-26N8-12N4-059X",
+      "payAmount": 47904,
+      "test": false,
+      "status": "pending",
+      "createdAt": 1796443646368,
+      "expiresAt": 1796470647000,
+      "fulfilled": false
     }
   },
   "settings": {
