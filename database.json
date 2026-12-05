@@ -16483,7 +16483,7 @@
       "payUrl": "https://app.buatqris.site/trx/87SV-26N8-12N4-059X",
       "payAmount": 47904,
       "test": false,
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1796443646368,
       "expiresAt": 1796470647000,
       "fulfilled": false
