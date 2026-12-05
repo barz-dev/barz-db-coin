@@ -15697,7 +15697,7 @@
       "id": "user_3N3hidh3cNlrQSyzjHJX6Z3uK1A",
       "email": "kaycenat37@gmail.com",
       "emailVerified": true,
-      "username": "",
+      "username": "vez",
       "alias": "Kay",
       "avatar": false,
       "avatarVer": 0,
@@ -15710,7 +15710,7 @@
       "freeUsed": 0,
       "freeResetAt": 0,
       "claimedCodes": [],
-      "apiKey": "",
+      "apiKey": "VEZ-SJ5AM59UZJRR",
       "allowedHosts": [],
       "banned": null,
       "totalReacts": 0,
@@ -16178,7 +16178,8 @@
     "maullolo": "user_3N3TMDgKLIX24ImddiM1tmr7XFK",
     "corntall": "user_3N3Z35Ita2QxZIpKJnWnbvDkfAZ",
     "zeky": "user_3N3ZlbNoMINyyrKE6TDII1kQZQe",
-    "someone": "user_3N3dhyHBsH2i1xOVK4LrPwROgYp"
+    "someone": "user_3N3dhyHBsH2i1xOVK4LrPwROgYp",
+    "vez": "user_3N3hidh3cNlrQSyzjHJX6Z3uK1A"
   },
   "apikeys": {
     "BARZ_DEV-64GWQU8TUB48": "user_3LQypNvWSzfbPUQbKDJ7nUI1g7Q",
@@ -16632,7 +16633,8 @@
     "MAULLOLO-THG7DNHSELT7": "user_3N3TMDgKLIX24ImddiM1tmr7XFK",
     "CORNTALL-SK4HBXNBKACP": "user_3N3Z35Ita2QxZIpKJnWnbvDkfAZ",
     "ZEKY-GARVHPAV5SSQ": "user_3N3ZlbNoMINyyrKE6TDII1kQZQe",
-    "SOMEONE-ATAB6X5VPK9G": "user_3N3dhyHBsH2i1xOVK4LrPwROgYp"
+    "SOMEONE-ATAB6X5VPK9G": "user_3N3dhyHBsH2i1xOVK4LrPwROgYp",
+    "VEZ-SJ5AM59UZJRR": "user_3N3hidh3cNlrQSyzjHJX6Z3uK1A"
   },
   "orders": {
     "gsVovOraBQBhERMsRoyW": {
