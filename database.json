@@ -15903,9 +15903,7 @@
       "freeResetAt": 0,
       "claimedCodes": [],
       "apiKey": "ZOFA-QJ8SA9VCKNVL",
-      "allowedHosts": [
-        "kontak.com"
-      ],
+      "allowedHosts": [],
       "banned": null,
       "totalReacts": 0,
       "legacyMigrated": true,
