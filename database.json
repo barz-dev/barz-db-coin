@@ -17221,6 +17221,26 @@
       "createdAt": 1796566628632,
       "expiresAt": 1796593629000,
       "fulfilled": false
+    },
+    "NqF0LDIcTVWZ1OkOZAZ2": {
+      "id": "NqF0LDIcTVWZ1OkOZAZ2",
+      "ref": "RCH-MXBXES7M-D72843",
+      "uid": "user_3N6T2fjV5GUYS9xbyOkhIxUpxMO",
+      "gw": "buatqris",
+      "kind": "limit",
+      "units": 50,
+      "amount": 2375,
+      "label": "50 Limit · diskon 5%",
+      "txId": "6BFT-26Y4-12GR-0629",
+      "qrisUrl": "https://app.buatqris.site/poto/qris/6BFT-26Y4-12GR-0629.png",
+      "qrisString": "",
+      "payUrl": "https://app.buatqris.site/trx/6BFT-26Y4-12GR-0629",
+      "payAmount": 2546,
+      "test": false,
+      "status": "pending",
+      "createdAt": 1796566672210,
+      "expiresAt": 1796593672000,
+      "fulfilled": false
     }
   },
   "settings": {
