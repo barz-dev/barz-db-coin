@@ -17027,7 +17027,7 @@
       "payUrl": "https://app.buatqris.site/trx/89HD-26CV-12XW-06YX",
       "payAmount": 2551,
       "test": false,
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1796536832265,
       "expiresAt": 1796563832000,
       "fulfilled": false
