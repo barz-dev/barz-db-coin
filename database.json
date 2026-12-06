@@ -17237,7 +17237,7 @@
       "payUrl": "https://app.buatqris.site/trx/6BFT-26Y4-12GR-0629",
       "payAmount": 2546,
       "test": false,
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1796566672210,
       "expiresAt": 1796593672000,
       "fulfilled": false
