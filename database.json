@@ -17217,7 +17217,7 @@
       "payUrl": "https://app.buatqris.site/trx/Q33T-2628-122E-06XU",
       "payAmount": 2489,
       "test": false,
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1796566628632,
       "expiresAt": 1796593629000,
       "fulfilled": false
