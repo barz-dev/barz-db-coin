@@ -17310,26 +17310,6 @@
       "fulfilled": true,
       "paidAt": 1796222168171
     },
-    "xNoUxnLcHzI68ho60vlC": {
-      "id": "xNoUxnLcHzI68ho60vlC",
-      "ref": "RCH-MX7QFSIC-9EAA64",
-      "uid": "user_3MyBKttWttyS61RMyt7KM7ROl03",
-      "gw": "buatqris",
-      "kind": "limit",
-      "units": 50,
-      "amount": 2375,
-      "label": "50 Limit · diskon 5%",
-      "txId": "EMPP-26EN-128R-03WH",
-      "qrisUrl": "https://app.buatqris.site/poto/qris/EMPP-26EN-128R-03WH.png",
-      "qrisString": "",
-      "payUrl": "https://app.buatqris.site/trx/EMPP-26EN-128R-03WH",
-      "payAmount": 2507,
-      "test": false,
-      "status": "expired",
-      "createdAt": 1796313097236,
-      "expiresAt": 1796340098000,
-      "fulfilled": false
-    },
     "5gwAWRXq_LZtX9wLNDE1": {
       "id": "5gwAWRXq_LZtX9wLNDE1",
       "ref": "RCH-MX9W5WV4-305149",
@@ -17410,6 +17390,26 @@
       "status": "expired",
       "createdAt": 1796566672210,
       "expiresAt": 1796593672000,
+      "fulfilled": false
+    },
+    "eDfrZzAtRU82zUvO2REN": {
+      "id": "eDfrZzAtRU82zUvO2REN",
+      "ref": "RCH-MXDGC53I-9A7004",
+      "uid": "user_3N9UKwvVse5ya4PKXlgpHHYpf29",
+      "gw": "buatqris",
+      "kind": "limit",
+      "units": 50,
+      "amount": 2375,
+      "label": "50 Limit · diskon 5%",
+      "txId": "ZDCJ-26JX-12T7-072T",
+      "qrisUrl": "https://app.buatqris.site/poto/qris/ZDCJ-26JX-12T7-072T.png",
+      "qrisString": "",
+      "payUrl": "https://app.buatqris.site/trx/ZDCJ-26JX-12T7-072T",
+      "payAmount": 2500,
+      "test": false,
+      "status": "pending",
+      "createdAt": 1796658927822,
+      "expiresAt": 1796685928000,
       "fulfilled": false
     }
   },
