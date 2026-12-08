@@ -17608,7 +17608,7 @@
       "payUrl": "https://app.buatqris.site/trx/Q2UX-264Q-12MX-089G",
       "payAmount": 475923,
       "test": false,
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1796729637148,
       "expiresAt": 1796756638000,
       "fulfilled": false
