@@ -17512,28 +17512,6 @@
       "fulfilled": true,
       "paidAt": 1796222168171
     },
-    "5gwAWRXq_LZtX9wLNDE1": {
-      "id": "5gwAWRXq_LZtX9wLNDE1",
-      "ref": "RCH-MX9W5WV4-305149",
-      "uid": "user_3N2SA86F1CLlkGh0EZMGg8RGG9Q",
-      "gw": "buatqris",
-      "kind": "role",
-      "tier": "vip",
-      "months": 1,
-      "perm": false,
-      "amount": 47500,
-      "label": "1 Bulan VIP · diskon 5%",
-      "txId": "87SV-26N8-12N4-059X",
-      "qrisUrl": "https://app.buatqris.site/poto/qris/87SV-26N8-12N4-059X.png",
-      "qrisString": "",
-      "payUrl": "https://app.buatqris.site/trx/87SV-26N8-12N4-059X",
-      "payAmount": 47904,
-      "test": false,
-      "status": "expired",
-      "createdAt": 1796443646368,
-      "expiresAt": 1796470647000,
-      "fulfilled": false
-    },
     "eDk6sWKfew3q-0CvsZJh": {
       "id": "eDk6sWKfew3q-0CvsZJh",
       "ref": "RCH-MXBFN7K9-D2F903",
@@ -17614,6 +17592,26 @@
       "expiresAt": 1796685928000,
       "fulfilled": true,
       "paidAt": 1796659011262
+    },
+    "wbJT9vfPFkj6eVd2LLB7": {
+      "id": "wbJT9vfPFkj6eVd2LLB7",
+      "ref": "RCH-MXEMFORG-EE8B97",
+      "uid": "user_3NBnyNw5RylMuS2eTMMedINmLhH",
+      "gw": "buatqris",
+      "kind": "limit",
+      "units": 10000,
+      "amount": 475000,
+      "label": "10.000 Limit · diskon 5%",
+      "txId": "Q2UX-264Q-12MX-089G",
+      "qrisUrl": "https://app.buatqris.site/poto/qris/Q2UX-264Q-12MX-089G.png",
+      "qrisString": "",
+      "payUrl": "https://app.buatqris.site/trx/Q2UX-264Q-12MX-089G",
+      "payAmount": 475923,
+      "test": false,
+      "status": "pending",
+      "createdAt": 1796729637148,
+      "expiresAt": 1796756638000,
+      "fulfilled": false
     }
   },
   "settings": {
