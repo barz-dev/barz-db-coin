@@ -16236,6 +16236,38 @@
         "error": "",
         "updatedAt": 0
       }
+    },
+    "user_3NAod8ceRcW2MJS4mmsaKel6kYN": {
+      "id": "user_3NAod8ceRcW2MJS4mmsaKel6kYN",
+      "email": "mamimamuptoyouuptoyou@gmail.com",
+      "emailVerified": true,
+      "username": "",
+      "alias": "mam imam—up to you",
+      "avatar": false,
+      "avatarVer": 0,
+      "createdAt": 1796699320504,
+      "role": "free",
+      "roleExpiresAt": 0,
+      "rolePermanent": false,
+      "roleMonths": 0,
+      "limit": 0,
+      "freeUsed": 0,
+      "freeResetAt": 0,
+      "claimedCodes": [],
+      "apiKey": "",
+      "allowedHosts": [],
+      "banned": null,
+      "totalReacts": 0,
+      "legacyMigrated": false,
+      "autoReact": {
+        "enabled": false,
+        "code": "",
+        "lastId": 0,
+        "emoji": "",
+        "reacted": 0,
+        "error": "",
+        "updatedAt": 0
+      }
     }
   },
   "usernames": {
