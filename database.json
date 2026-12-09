@@ -16753,7 +16753,7 @@
       "id": "user_3NEvqbXx3BdAihzNGqNdFekxaeU",
       "email": "stockzamstr@gmail.com",
       "emailVerified": true,
-      "username": "",
+      "username": "rizzst",
       "alias": "Stockzamstr",
       "avatar": false,
       "avatarVer": 0,
@@ -16766,7 +16766,7 @@
       "freeUsed": 0,
       "freeResetAt": 0,
       "claimedCodes": [],
-      "apiKey": "",
+      "apiKey": "RIZZST-6C8B9WXS3PTS",
       "allowedHosts": [],
       "banned": null,
       "totalReacts": 0,
@@ -17266,7 +17266,8 @@
     "teror": "user_3NDhHAlODpN4hkLUBALyzutZrVm",
     "tommy_15": "user_3NDpfQnpCBDoXIDShgJjEixz1sd",
     "daffa76_67": "user_3NEDegQcVbdWLChV0LHkpAm58Tj",
-    "rizz": "user_3NEu0Y1qJl3mAqsLbncDfXc6spn"
+    "rizz": "user_3NEu0Y1qJl3mAqsLbncDfXc6spn",
+    "rizzst": "user_3NEvqbXx3BdAihzNGqNdFekxaeU"
   },
   "apikeys": {
     "BARZ_DEV-64GWQU8TUB48": "user_3LQypNvWSzfbPUQbKDJ7nUI1g7Q",
@@ -17752,7 +17753,8 @@
     "TEROR-22MLE37MT934": "user_3NDhHAlODpN4hkLUBALyzutZrVm",
     "TOMMY_15-M26S9GULEWX3": "user_3NDpfQnpCBDoXIDShgJjEixz1sd",
     "DAFFA76_67-9XYQCGQ34R8X": "user_3NEDegQcVbdWLChV0LHkpAm58Tj",
-    "RIZZ-KUVKRT26JVBL": "user_3NEu0Y1qJl3mAqsLbncDfXc6spn"
+    "RIZZ-KUVKRT26JVBL": "user_3NEu0Y1qJl3mAqsLbncDfXc6spn",
+    "RIZZST-6C8B9WXS3PTS": "user_3NEvqbXx3BdAihzNGqNdFekxaeU"
   },
   "orders": {
     "gsVovOraBQBhERMsRoyW": {
