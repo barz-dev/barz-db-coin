@@ -18388,7 +18388,7 @@
       "payUrl": "https://app.buatqris.site/trx/ZY9B-26WZ-12M6-107V",
       "payAmount": 2514,
       "test": false,
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1796910387482,
       "expiresAt": 1796937388000,
       "fulfilled": false
