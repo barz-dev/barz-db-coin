@@ -18456,7 +18456,7 @@
       "payUrl": "https://app.buatqris.site/trx/YKFB-26JL-12WD-11PT",
       "payAmount": 2550,
       "test": false,
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1796992328298,
       "expiresAt": 1797019328000,
       "fulfilled": false
